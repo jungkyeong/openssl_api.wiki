@@ -1,5 +1,6 @@
 ## 버전
-version_001: 암호화 알고리즘 다양화, 서명/검증, 비대칭 키 생성
+* version_001: 암호화 알고리즘 다양화, 서명/검증, 비대칭 키 생성
+* //version_002: openssl 3.5 version add, option build
 
 ## 참고
 
