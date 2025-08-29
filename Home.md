@@ -1,3 +1,8 @@
+## 버전
+version_001: 암호화 알고리즘 다양화, 서명/검증, 비대칭 키 생성
+
+## 참고
+
 ### RSA 생성
 1. 개인키 생성
 * openssl genrsa -out private_key.pem 2048
