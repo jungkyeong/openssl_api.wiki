@@ -3,7 +3,7 @@
 
 2. version_002: 알고리즘 다양화 
 * (해시, 암,복호화 옵션화 (SHA-256,512 / ARIA 128,192,256 / AES 128,192,256))
-* EC 알고리즘 추가
+* EC 알고리즘 추가 (서명, 검증)
 
 3. // version_003: openssl 3.5 version add, option build
 
